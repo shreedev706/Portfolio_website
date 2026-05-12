@@ -1,5 +1,9 @@
 import { ChevronLeft, ChevronRight, Quote } from "lucide-react";
 import { useState } from "react";
+import roshanthapa from "../assets/roshanthapa.jpg";
+import yogeshpanta from "../assets/yogesh.jpg";
+import sanjibkushwaha from "../assets/sanjib.jpg";
+import vivekanandakushwaha from "../assets/bibek.jpg";
 
 const testimonials = [
   {
@@ -8,7 +12,7 @@ const testimonials = [
     author: "Roshan Thapa",
     role: "Software Developer, T",
     avatar:
-      "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&h=100&fit=crop",
+      roshanthapa,
   },
   {
     quote:
@@ -16,7 +20,7 @@ const testimonials = [
     author: "Yogesh Panta",
     role: "Ai/Ml Engineer, Digital Solutions",
     avatar:
-      "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop",
+      yogeshpanta,
   },
   {
     quote:
@@ -24,7 +28,7 @@ const testimonials = [
     author: "Sanjib Kushwaha",
     role: "Flutter Developer, StartUp Labs",
     avatar:
-      "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&h=100&fit=crop",
+      sanjibkushwaha,
   },
   {
     quote:
@@ -32,7 +36,7 @@ const testimonials = [
     author: "Vivekananda Kushwaha",
     role: "CEO, Kushfintech",
     avatar:
-      "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop",
+      vivekanandakushwaha,
   },
 ];
 
