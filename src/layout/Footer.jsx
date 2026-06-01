@@ -1,4 +1,5 @@
 import { Github, Linkedin, Twitter, Heart } from "lucide-react";
+import { Analytics } from "@vercel/analytics/next"
 
 const socialLinks = [
   { icon: Github, href: "https://github.com/shreedev706", label: "GitHub" },

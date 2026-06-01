@@ -2,11 +2,11 @@ const experiences = [
 
   {
     period: "2025 — 2026",
-    role: "Frontend Developer",
-    company: "kushfintech",
+    role: "Robotics  Coding And AI Trainer",
+    company: "Omni orbit",
     description:
-      "Built and maintained multiple React applications for enterprise clients.", 
-    technologies: ["React", "Redux", "Jest", "Cypress"],
+      "Built and maintained multiple robotics projects using Arduino and Tinkercad, and conducted workshops on AI and coding for students. Developed interactive lesson plans and hands-on activities to engage learners in STEM topics.",
+    technologies: ["Arduino", "Tinkercad", "Python", "AI"],
     current: false,
   },
   {
@@ -88,11 +88,10 @@ export const Experience = () => {
 
                 {/* Content */}
                 <div
-                  className={`pl-8 md:pl-0 ${
-                    idx % 2 === 0
-                      ? "md:pr-16 md:text-right"
-                      : "md:col-start-2 md:pl-16"
-                  }`}
+                  className={`pl-8 md:pl-0 ${idx % 2 === 0
+                    ? "md:pr-16 md:text-right"
+                    : "md:col-start-2 md:pl-16"
+                    }`}
                 >
                   <div
                     className={`glass p-6 rounded-2xl border border-primary/30 hover:border-primary/50 transition-all duration-500`}
@@ -106,9 +105,8 @@ export const Experience = () => {
                       {exp.description}
                     </p>
                     <div
-                      className={`flex flex-wrap gap-2 mt-4 ${
-                        idx % 2 === 0 ? "md:justify-end" : ""
-                      }`}
+                      className={`flex flex-wrap gap-2 mt-4 ${idx % 2 === 0 ? "md:justify-end" : ""
+                        }`}
                     >
                       {exp.technologies.map((tech, techIdx) => (
                         <span

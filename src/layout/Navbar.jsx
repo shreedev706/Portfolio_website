@@ -1,6 +1,7 @@
 import { Button } from "@/components/Button";
 import { Menu, X } from "lucide-react";
 import { useEffect, useState } from "react";
+import { Analytics } from "@vercel/analytics/next"
 
 const navLinks = [
   { href: "#about", label: "About" },
