@@ -2,22 +2,22 @@ import { ArrowUpRight, Github } from "lucide-react";
 import { AnimatedBorderButton } from "@/components/AnimatedBorderButton";
 const projects = [
   {
-    title: "Fintech Dashboard",
+    title: "Ai Resume Reviewer",
     description:
-      "A comprehensive financial analytics platform with real-time data visualization, portfolio management, and AI-powered insights.",
+      "An AI-powered resume review tool that provides personalized feedback and suggestions to help job seekers improve their resumes and increase their chances of landing interviews.",
     image: "/projects/project1.png",
-    tags: ["Next.js", "Typescript", "NodeJS"],
-    link: "#",
-    github: "https://github.com/shreedev706/Fintech_Dashboard",
+    tags: ["Puterjs", "Python", "React"],
+    link: "ai-resume-reviewer-2tlrnb1ub-shreedev-sharmas-projects.vercel.app",
+    github: "https://github.com/shreedev706/Ai_resume_reviewer",
   },
   {
-    title: "E-Commerce Platform",
+    title: "Job Portal",
     description:
-      "A full-featured e-commerce solution with inventory management, payment processing, and analytics dashboard.",
+      "A full-featured job portal with user authentication, job listing, and application management.",
     image: "/projects/project2.png",
     tags: ["React", "Express", "MongoDB", "Tailwind"],
     link: "#",
-    github: "https://github.com/shreedev706/Ecommerce_App",
+    github: "https://github.com/shreedev706/JobPortal",
   },
   {
     title: "Library Management System",
